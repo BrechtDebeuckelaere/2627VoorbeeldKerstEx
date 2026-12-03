@@ -1,3 +1,34 @@
+_max = Symbol();
+_leerling_id = Symbol();
+_resultaten = Symbol();
+class leerling {
+  constructor(leerling_id) {
+    this[_leerling_id] = leerling_id;
+    this[_max] = 10;
+    this[_resultaten] = null;
+  }
+  leerling_id() {
+    return this._leerling_id;
+  }
+  getresultaten() {
+    if ((this[_resultaten] = null)) {
+      throw new err();
+    } else {
+      return this.resultaten;
+    }
+  }
+  setResultaten(resultaten) {
+    this.resultaten = resultaten;
+  }
+}
+
+mijnleerling = new leerling(105);
+mijnleerling.setResultaten([
+  { wiskunde: [7, 8, 3] },
+  { nederlands: [7, 8, 3] },
+]);
+console.log(mijnleerling);
+
 const resultaten = [
   {
     leerling_id: 101,

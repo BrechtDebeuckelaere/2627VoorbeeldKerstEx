@@ -5,11 +5,11 @@
  *      - max is een private variable
  *
  * 2. bouw een server op die volgende routes doet werken:
- * http://localhost:3000/leerlingen => alle leerlingen in een lijst (naam voornaam)
- * http://localhost:3000/leerling/:ID => gemiddelde resultaat van de verschillende vakken
- * http://localhost:3000/resultaat/:ID/:VAK => resultaat van 1 lln
- * http://localhost:3000/resultaat/:VAK => algemeen gemiddelde van alle lln voor dat vak
- * http://localhost:3000/rapport/:ID => totaal rapport van een lln
+ * http://localhost:4500/leerlingen => alle leerlingen in een lijst (naam voornaam)
+ * http://localhost:4500/leerling/:ID => gemiddelde resultaat van de verschillende vakken
+ * http://localhost:4500/resultaat/:ID/:VAK => resultaat van 1 lln
+ * http://localhost:4500/resultaat/:VAK => algemeen gemiddelde van alle lln voor dat vak
+ * http://localhost:4500/rapport/:ID => totaal rapport van een lln
  */
 const express = require("express");
 const { leerlingen } = require("./databank/leerlingen");
@@ -73,6 +73,6 @@ app.get("/rapport/:ID", (req, res) => {
   res.send(gemiddeldepunten);
 });
 
-app.listen(3000, (err) => {
+app.listen(4500, (err) => {
   console.log("server actief op http://localhost:3000");
 });
