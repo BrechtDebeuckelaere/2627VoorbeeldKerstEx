@@ -18,7 +18,7 @@ class leerling {
     }
   }
   setResultaten(resultaten) {
-    this.resultaten = resultaten;
+    this[_resultaten] = resultaten;
   }
 }
 
