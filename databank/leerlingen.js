@@ -20,3 +20,5 @@ const leerlingen = [
     achternaam: "Maes",
   },
 ];
+
+module.exports = { leerlingen };
